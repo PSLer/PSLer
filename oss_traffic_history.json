@@ -1153,5 +1153,40 @@
     },
     "total_14d_clones": 465,
     "total_14d_unique_clones": 147
+  },
+  {
+    "date": "2026-12-07",
+    "repos": {
+      "3D-TSV": {
+        "clones": 95,
+        "unique_clones": 40
+      },
+      "TOP3D_XL": {
+        "clones": 53,
+        "unique_clones": 29
+      },
+      "SGLDBench": {
+        "clones": 254,
+        "unique_clones": 18
+      },
+      "PSLshell": {
+        "clones": 34,
+        "unique_clones": 33
+      },
+      "Infill_plus": {
+        "clones": 8,
+        "unique_clones": 8
+      },
+      "TopRank3": {
+        "clones": 9,
+        "unique_clones": 7
+      },
+      "MiniFEM": {
+        "clones": 15,
+        "unique_clones": 13
+      }
+    },
+    "total_14d_clones": 468,
+    "total_14d_unique_clones": 148
   }
 ]
